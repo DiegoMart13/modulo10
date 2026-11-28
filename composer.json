@@ -1,0 +1,9 @@
+{
+    "name": "diegomartinez/modulo10",
+    "description": "Proyecto del modulo 10 del diplomado UNAM",
+    "type": "project",
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
