@@ -13,6 +13,8 @@ de control de versiones.
 
 Diego Alberto Martínez Ruiz
 
+Correo electrónico: diegomaitmo223@gmail.com
+
 ## Tecnologías utilizadas
 
 - Windows y WSL2 (Ubuntu)
@@ -27,6 +29,9 @@ Diego Alberto Martínez Ruiz
 - Visual Studio Code
 - Git 2.53.0
 - GitLab
+- Git 2.53.0
+- GitLab
+- GitHub
 
 ## Arquitectura del proyecto
 
@@ -109,9 +114,14 @@ docker compose down
 
 ## Control de versiones
 
-El proyecto utiliza Git y GitLab.
+El proyecto utiliza Git, GitLab y GitHub.
 
 La rama principal de trabajo es develop.
+
+Repositorios remotos:
+
+- GitLab (origin): conexión mediante HTTPS.
+- GitHub (github): conexión mediante SSH.
 
 ## Configuración de seguridad
 
@@ -135,4 +145,5 @@ que info.php devuelve HTTP 200.
 Se configuró un ambiente de desarrollo basado en
 contenedores, verificando el funcionamiento de PHP,
 PostgreSQL, Composer, PsySH y Mailpit, así como la
-integración del repositorio local con GitLab.
+integración del repositorio local con GitLab y GitHub
+mediante HTTPS y SSH, respectivamente.
