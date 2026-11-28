@@ -8,9 +8,10 @@ services:
     networks:
       - mod10-net
     ports:
-      - "80:80"
+    - "127.0.0.1:80:80"
     volumes:
-      - ./:/var/www/html
+    - ./:/var/www/html
+    - ./config/apache/000-default.conf:/etc/apache2/sites-available/000-default.conf:ro
     environment:
       TZ: America/Mexico_City
 

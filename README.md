@@ -76,7 +76,7 @@ docker exec webserver composer install
 
 Acceder desde el navegador a:
 
-http://localhost/public/info.php
+http://localhost/info.php
 
 ### 6. Verificar PostgreSQL
 
@@ -112,6 +112,23 @@ docker compose down
 El proyecto utiliza Git y GitLab.
 
 La rama principal de trabajo es develop.
+
+## Configuración de seguridad
+
+El servidor Apache utiliza el directorio public
+como raíz de los documentos accesibles vía HTTP.
+
+La configuración personalizada se encuentra en:
+
+config/apache/000-default.conf
+
+Esta configuración permite mantener los archivos
+internos del proyecto fuera del acceso web,
+incluyendo .env, .git y composer.json.
+
+Las pruebas realizadas mediante curl confirmaron
+que dichos archivos devuelven HTTP 404, mientras
+que info.php devuelve HTTP 200.
 
 ## Conclusión
 
